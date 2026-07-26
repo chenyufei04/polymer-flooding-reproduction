@@ -1,0 +1,91 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test, coverage, and type-checker caches
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.hypothesis/
+
+# Packaging and build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# IDE and editor settings
+.idea/
+.vscode/
+*.code-workspace
+*.swp
+*.swo
+*~
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# M1 generated simulation outputs
+# Includes generated CSV, JSON, PNG, and results_dashboard.html files.
+outputs/
+
+# M2 generated and processed datasets
+data/generated/
+data/processed/
+data/interim/
+
+# Trained models and experiment artifacts
+models/
+checkpoints/
+runs/
+mlruns/
+wandb/
+
+# Large serialized data/model files
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.onnx
+*.pt
+*.pth
+
+# Local archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/

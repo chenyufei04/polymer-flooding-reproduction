@@ -1,0 +1,32 @@
+grid:
+  length_m: 100.0
+  area_m2: 10.0
+  cells: 100
+
+rock:
+  porosity: 0.25
+  permeability_m2: 9.869233e-13  # 1 Darcy
+
+fluid:
+  water_viscosity_pa_s: 0.001
+  oil_viscosity_pa_s: 0.005
+
+relative_permeability:
+  connate_water_saturation: 0.20
+  residual_oil_saturation: 0.20
+  water_endpoint: 0.30
+  oil_endpoint: 0.80
+  water_exponent: 2.0
+  oil_exponent: 2.0
+
+polymer:
+  injected_concentration_kg_m3: 1.5
+  viscosity_linear_coefficient_m3_kg: 1.0
+  viscosity_quadratic_coefficient_m6_kg2: 0.15
+
+operation:
+  injection_rate_m3_day: 5.0
+  outlet_pressure_pa: 10000000.0
+  injected_pore_volumes: 1.5
+  cfl: 0.45
+  output_points: 151
